@@ -49,13 +49,45 @@
 
 ## 📊 GitHub Stats & Trophies
 
+## 📊 GitHub Stats & Trophies
+
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=InsaSaleem&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=InsaSaleem&theme=tokyonight&hide_border=true" width="49%" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=InsaSaleem&theme=tokyonight&column=4&margin-w=15&margin-h=15&no-frame=true" width="100%" alt="GitHub trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=InsaSaleem&theme=tokyonight&column=8&margin-w=8&margin-h=8&no-frame=true" width="100%" alt="GitHub trophies" />
+</p>
+
+## 📈 Graphs and Charts
+
+<h3 align="center">Activity overview</h3>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=InsaSaleem&theme=tokyonight" width="100%" alt="Activity overview" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/InsaSaleem" width="100%" alt="Contributions over the last year" />
+</p>
+
+<h3 align="center">Languages and habits</h3>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=InsaSaleem&theme=tokyonight" width="49%" alt="Repositories per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=InsaSaleem&theme=tokyonight" width="49%" alt="Languages by commit" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=InsaSaleem&theme=tokyonight" width="49%" alt="Stats summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=InsaSaleem&theme=tokyonight&utcOffset=5" width="49%" alt="Commits by time of day" />
+</p>
+
+<h3 align="center">Language orbit</h3>
+
+<p align="center">
+  <img src="https://stats.pphat.top/languages?username=InsaSaleem" width="100%" alt="Animated language map" />
 </p>
 
 ## 📈 Graphs and Charts
