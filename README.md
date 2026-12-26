@@ -31,9 +31,9 @@
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InsaSaleem)
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insasaleem6@gmail.com)
 
-<!-- Resume: paste YOUR public resume link below, then uncomment
+<!-- Resume: paste YOUR public resume link below, then uncomment -->
 📄 [Resume]("C:\Users\123\Desktop\internshpiss\INSA SALEEM RESUME (1).pdf")
--->
+
 
 <br clear="right" />
 
