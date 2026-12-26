@@ -14,21 +14,29 @@
   <img src="https://komarev.com/ghpvc/?username=insasaleem&label=Profile%20views&color=0e75b6&style=flat" alt="insasaleem profile views" /> 
 </p>
 
-### 🚀 About Me
 
-- 🌱 I’m currently learning **React**
-- 👨‍💻 All of my projects are available at [https://insasaleem.github.io/InsaSaleem/](https://insasaleem.github.io/InsaSaleem/)
-- 💬 Ask me about **HTML, CSS, JavaScript**
+## 🚀 About Me
+
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Coding animation" />
+
+![Profile views](https://komarev.com/ghpvc/?username=InsaSaleem&style=flat-square)
+
+- 🔭 I’m currently working on a **research project**
+- 🤝 I’m looking for help with **feedback and collaboration on my research**
+- 🌱 I’m currently learning **React** and **Node.js**
+- 💬 Ask me about **Web Development, HTML, CSS, JavaScript**
 - 📫 How to reach me: **insasaleem6@gmail.com**
+- 👨‍💻 All of my projects are available at [insasaleem.github.io/InsaSaleem](https://insasaleem.github.io/InsaSaleem/)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/insa-saleem/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="insa saleem linkedin" height="30" width="40" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/insa-saleem/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InsaSaleem)
+[![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insasaleem6@gmail.com)
 
----
+📄 [Resume](https://github.com/InsaSaleem/InsaSaleem/blob/main/INSA-SALEEM-RESUME.pdf)
+
+<br clear="right" />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### 🏆 GitHub Trophies
 <p align="center">
