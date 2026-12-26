@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="images/Banner.jpg" alt="Insa Saleem Banner" width="100%" />
 </p>
@@ -9,19 +8,12 @@
 </p>
 
 <p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=insasaleem&label=Profile%20views&color=0e75b6&style=flat" alt="insasaleem profile views" /> 
+  <img src="https://komarev.com/ghpvc/?username=InsaSaleem&label=Profile%20views&color=0e75b6&style=flat" alt="InsaSaleem profile views" /> 
 </p>
-
-
-
-
 
 <!-- About Me -->
 
-
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Coding animation" />
-
-![Profile views](https://komarev.com/ghpvc/?username=InsaSaleem&style=flat-square)
 
 - 🔭 I’m currently working on a **research project**
 - 🤝 I’m looking for help with **feedback and collaboration on my research**
@@ -38,15 +30,6 @@
 
 <br clear="right" />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
-
-<br clear="right" />
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
-
-<br clear="right" />
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 ---
 
 ### 🏆 GitHub Trophies
@@ -56,8 +39,6 @@
   <a href="mailto:insasaleem6@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://insasaleem.web.app"><img src="https://img.shields.io/badge/Portfolio-7AA5FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### 🛠️ Languages and Tools
 
@@ -82,8 +63,6 @@
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=InsaSaleem&theme=tokyonight&column=4&margin-w=15&margin-h=15&no-frame=true" width="100%" alt="GitHub trophies" />
 </p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## 📈 Graphs and Charts
 
@@ -115,8 +94,6 @@
   <img src="https://stats.pphat.top/languages?username=InsaSaleem" width="100%" alt="Animated language map" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
-
 ## 📂 Featured Projects
 
 <p align="center">
@@ -128,14 +105,10 @@
   <a href="https://github.com/InsaSaleem/Chef-AI"><img src="https://github-stats-extended.vercel.app/api/pin/?username=InsaSaleem&repo=Chef-AI&theme=tokyonight&hide_border=true" width="49%" alt="Chef-AI" /></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
-
 ## 🎖️ Experience
 
 - **Internship:** data analytics projects at CodeAlpha
 - **Workshop:** three-day Odoo 19 development workshop
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <p align="center"><b>Let’s build something useful together.</b></p>
 
