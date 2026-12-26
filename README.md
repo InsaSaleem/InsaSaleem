@@ -47,7 +47,7 @@
 
 ---
 
-## 🏆 GitHub Stats &amp; Trophies
+## 📊 GitHub Stats & Trophies
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=InsaSaleem&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub stats" />
@@ -63,7 +63,7 @@
 <h3 align="center">Activity overview</h3>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=InsaSaleem&theme=tokyonight" width="Activity overview" alt="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=InsaSaleem&theme=tokyonight" width="100%" alt="Activity overview" />
 </p>
 
 <p align="center">
@@ -86,6 +86,13 @@
 
 <p align="center">
   <img src="https://stats.pphat.top/languages?username=InsaSaleem" width="100%" alt="Animated language map" />
+</p>
+
+<!-- Add your 3 shared screenshots in images/ (or swap to their raw GitHub URLs) -->
+<p align="center">
+  <img src="images/stats-1.png" width="32%" alt="GitHub stats screenshot 1" />
+  <img src="images/stats-2.png" width="32%" alt="GitHub stats screenshot 2" />
+  <img src="images/stats-3.png" width="32%" alt="GitHub stats screenshot 3" />
 </p>
 
 ## 📂 Featured Projects
