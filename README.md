@@ -31,7 +31,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InsaSaleem)
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insasaleem6@gmail.com)
 
-📄 [Resume](C:\Users\123\Desktop\nisa\InsaSaleem\INSA SALEEM RESUME (1).pdf)
+📄 [Resume](C:\Users\123\Desktop\internshpiss)
 
 <br clear="right" />
 
