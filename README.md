@@ -22,7 +22,7 @@
 - 📫 How to reach me: **insasaleem6@gmail.com**
 - 👨‍💻 All of my projects are available at [insasaleem.github.io/InsaSaleem](https://insasaleem.github.io/InsaSaleem/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/insa-saleem/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/insa-saleem-frontend-dev-designer/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InsaSaleem)
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insasaleem6@gmail.com)
 
@@ -31,8 +31,6 @@
 <br clear="right" />
 
 ---
-
-
 
 ### 🛠️ Languages and Tools
 
@@ -48,8 +46,6 @@
 ---
 
 ## 📊 GitHub Stats & Trophies
-
-
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=InsaSaleem&show_icons=true&theme=transparent&hide_border=true&title_color=0e75b6&text_color=24292f&icon_color=0e75b6&ring_color=d946ef" width="49%" alt="GitHub stats" />
@@ -90,56 +86,11 @@
   <img src="https://stats.pphat.top/languages?username=InsaSaleem" width="100%" alt="Animated language map" />
 </p>
 
-## 📈 Graphs and Charts
-
-<h3 align="center">Activity overview</h3>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=InsaSaleem&theme=tokyonight" width="100%" alt="Activity overview" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/InsaSaleem" width="100%" alt="Contributions over the last year" />
-</p>
-
-<h3 align="center">Languages and habits</h3>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=InsaSaleem&theme=tokyonight" width="49%" alt="Repositories per language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=InsaSaleem&theme=tokyonight" width="49%" alt="Languages by commit" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=InsaSaleem&theme=tokyonight" width="49%" alt="Stats summary" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=InsaSaleem&theme=tokyonight&utcOffset=5" width="49%" alt="Commits by time of day" />
-</p>
-
-<h3 align="center">Language orbit</h3>
-
-<p align="center">
-  <img src="https://stats.pphat.top/languages?username=InsaSaleem" width="100%" alt="Animated language map" />
-</p>
-
-<!-- Add your 3 shared screenshots in images/ (or swap to their raw GitHub URLs) -->
-<p align="center">
-  <img src="images/stats-1.png" width="32%" alt="GitHub stats screenshot 1" />
-  <img src="images/stats-2.png" width="32%" alt="GitHub stats screenshot 2" />
-  <img src="images/stats-3.png" width="32%" alt="GitHub stats screenshot 3" />
-</p>
-
-## 📂 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/InsaSaleem/LedgerMind-AI"><img src="https://github-stats-extended.vercel.app/api/pin/?username=InsaSaleem&repo=LedgerMind-AI&theme=tokyonight&hide_border=true" width="49%" alt="LedgerMind-AI" /></a>
-  <a href="https://github.com/InsaSaleem/Oppora-AI"><img src="https://github-stats-extended.vercel.app/api/pin/?username=InsaSaleem&repo=Oppora-AI&theme=tokyonight&hide_border=true" width="49%" alt="Oppora-AI" /></a>
-  <a href="https://github.com/InsaSaleem/TypeBloom"><img src="https://github-stats-extended.vercel.app/api/pin/?username=InsaSaleem&repo=TypeBloom&theme=tokyonight&hide_border=true" width="49%" alt="TypeBloom" /></a>
-  <a href="https://github.com/InsaSaleem/SmartLib-Mobile"><img src="https://github-stats-extended.vercel.app/api/pin/?username=InsaSaleem&repo=SmartLib-Mobile&theme=tokyonight&hide_border=true" width="49%" alt="SmartLib-Mobile" /></a>
-  <a href="https://github.com/InsaSaleem/End-to-End-Data-Analytics-Project"><img src="https://github-stats-extended.vercel.app/api/pin/?username=InsaSaleem&repo=End-to-End-Data-Analytics-Project&theme=tokyonight&hide_border=true" width="49%" alt="End-to-End-Data-Analytics-Project" /></a>
-  <a href="https://github.com/InsaSaleem/Chef-AI"><img src="https://github-stats-extended.vercel.app/api/pin/?username=InsaSaleem&repo=Chef-AI&theme=tokyonight&hide_border=true" width="49%" alt="Chef-AI" /></a>
-</p>
-
 ## 🎖️ Experience
 
+- **Internship:** SaaS & Web Development Intern at TechCognify (Apr 2026 – Jul 2026)
+- **Internship:** Front-End Development Intern at Developers Hub Corporation (Jan 2026 – Feb 2026)
+- **Internship:** Campus Ambassador & Digital Marketing Intern at International Model United Nations (IMUN) (Feb 2026 – Mar 2026)
 - **Internship:** data analytics projects at CodeAlpha
 - **Workshop:** three-day Odoo 19 development workshop
 
@@ -148,3 +99,4 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=140&section=footer" width="100%" alt="" />
 </p>
+```[cite: 13, 14]
