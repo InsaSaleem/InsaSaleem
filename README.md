@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="images/Banner.jpg" alt="Insa Saleem Banner" width="100%" />
-</p>
+
 
 <h1 align="center">Hi 👋, I'm Insa Saleem</h1>
 
