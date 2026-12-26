@@ -33,7 +33,7 @@
 ### 🏆 GitHub Trophies
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=InsaSaleem&theme=tokyonight&column=4&margin-w=15&margin-h=15" alt="Insa's Trophies" width="100%" />
+    <img src="https://github-profile-trophy.vercel.app/?username=insasaleem&theme=tokyonight&column=4&margin-w=15&margin-h=15" alt="Insa's Trophies" width="100%" />
   </a>
 </p>
 
@@ -57,15 +57,15 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-stats-extended.vercel.app/api?username=InsaSaleem&show_icons=true&theme=tokyonight" width="100%" alt="Insa's Stats" />
+      <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=insasaleem&show_icons=true&theme=tokyonight" width="100%" alt="Insa's Stats" />
     </td>
     <td align="center" width="50%">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=InsaSaleem&layout=compact&theme=tokyonight" width="100%" alt="Top Langs" />
+      <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=insasaleem&layout=compact&theme=tokyonight" width="100%" alt="Top Langs" />
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="100%">
-      <img src="https://streak-stats.demolab.com/?user=InsaSaleem&theme=tokyonight" width="100%" alt="Insa's Streak" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=insasaleem&theme=tokyonight" width="100%" alt="Insa's Streak" />
     </td>
   </tr>
 </table>
@@ -74,10 +74,5 @@
 
 ### 📈 Activity Matrix
 <p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/InsaSaleem" width="100%" alt="Insa's contribution graph" />
-</p>
-
-<!-- Animated wave footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=140&section=footer" width="100%" alt="Animated wave" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=insasaleem&theme=tokyonight&bg_color=00000000&hide_border=true&area=true" width="100%" alt="Insa's Activity Graph" />
 </p>
