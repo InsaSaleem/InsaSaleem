@@ -14,7 +14,7 @@
 
 
 <!-- About Me -->
-## 🚀 About Me
+
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Coding animation" />
 
@@ -32,7 +32,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insasaleem6@gmail.com)
 
 <!-- Resume: paste YOUR public resume link below, then uncomment
-📄 [Resume](INSA SALEEM RESUME (1).pdf)
+📄 [Resume]("C:\Users\123\Desktop\internshpiss\INSA SALEEM RESUME (1).pdf")
 -->
 
 <br clear="right" />
