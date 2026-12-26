@@ -19,6 +19,8 @@
 - 🤝 I’m looking for help with **feedback and collaboration on my research**
 - 🌱 I’m currently learning **React** and **Node.js**
 - 💬 Ask me about **Web Development, HTML, CSS, JavaScript**
+- 📊 Interested in Data Analytics and exploring data-driven solutions
+- 🤝 Open to collaborating on student projects and beginner-friendly open source
 - 📫 How to reach me: **insasaleem6@gmail.com**
 - 👨‍💻 All of my projects are available at [insasaleem.github.io/InsaSaleem](https://insasaleem.github.io/InsaSaleem/)
 
