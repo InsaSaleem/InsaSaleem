@@ -4,7 +4,7 @@
 <h1 align="center">Hi 👋, I'm Insa Saleem</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=600&color=7AA5FF&center=true&vCenter=true&width=600&lines=Frontend+Web+Developer;Data+Analyst;Computer+Science+Student" alt="Web Developer, Data Analyst, Computer Science Student" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=600&color=7AA5FF&center=true&vCenter=true&width=600&lines=Web+Developer;Data+Analyst;Computer+Science+Student" alt="Web Developer, Data Analyst, Computer Science Student" />
 </p>
 
 <p align="left"> 
