@@ -12,9 +12,9 @@
   <img src="https://komarev.com/ghpvc/?username=insasaleem&label=Profile%20views&color=0e75b6&style=flat" alt="insasaleem profile views" /> 
 </p>
 
-### 🚀 About Me
 
-## 🚀 About Me
+
+<--## 🚀 About Me -->
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Coding animation" />
 
