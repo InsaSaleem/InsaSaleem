@@ -16,6 +16,9 @@
 <!-- About Me -->
 
 
+<!-- About Me -->
+
+
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Coding animation" />
 
 ![Profile views](https://komarev.com/ghpvc/?username=InsaSaleem&style=flat-square)
@@ -27,13 +30,15 @@
 - 📫 How to reach me: **insasaleem6@gmail.com**
 - 👨‍💻 All of my projects are available at [insasaleem.github.io/InsaSaleem](https://insasaleem.github.io/InsaSaleem/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](PASTE-YOUR-LINKEDIN-URL-HERE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/insa-saleem/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InsaSaleem)
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insasaleem6@gmail.com)
 
-<!-- Resume: paste YOUR public resume link below, then uncomment -->
-📄 [Resume]("C:\Users\123\Desktop\internshpiss\INSA SALEEM RESUME (1).pdf")
+📄 [Resume](https://github.com/InsaSaleem/InsaSaleem/blob/main/INSA-SALEEM-RESUME.pdf)
 
+<br clear="right" />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <br clear="right" />
 
