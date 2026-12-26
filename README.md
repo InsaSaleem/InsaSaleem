@@ -49,15 +49,15 @@
 
 ## 📊 GitHub Stats & Trophies
 
-## 📊 GitHub Stats & Trophies
+
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=InsaSaleem&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=InsaSaleem&theme=tokyonight&hide_border=true" width="49%" alt="Contribution streak" />
+  <img src="https://github-stats-extended.vercel.app/api?username=InsaSaleem&show_icons=true&theme=transparent&hide_border=true&title_color=0e75b6&text_color=24292f&icon_color=0e75b6&ring_color=d946ef" width="49%" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=InsaSaleem&theme=default&hide_border=true&ring=d946ef&fire=0e75b6&currStreakLabel=0e75b6" width="49%" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=InsaSaleem&theme=tokyonight&column=8&margin-w=8&margin-h=8&no-frame=true" width="100%" alt="GitHub trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=InsaSaleem&theme=flat&column=8&row=1&margin-w=6&margin-h=6&no-frame=true&no-bg=true" width="100%" alt="GitHub trophies" />
 </p>
 
 ## 📈 Graphs and Charts
