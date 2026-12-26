@@ -13,8 +13,8 @@
 </p>
 
 
-
-<--## 🚀 About Me -->
+<!-- About Me -->
+## 🚀 About Me
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Coding animation" />
 
@@ -31,7 +31,13 @@
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InsaSaleem)
 [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:insasaleem6@gmail.com)
 
-📄 [Resume](C:\Users\123\Desktop\internshpiss)
+<!-- Resume: paste YOUR public resume link below, then uncomment
+📄 [Resume](INSA SALEEM RESUME (1).pdf)
+-->
+
+<br clear="right" />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <br clear="right" />
 
