@@ -267,7 +267,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // ============================================
 //  TYPING TERMINAL ENGINE EFFECT
 // ============================================
-const phrases = ['Web Developer.', 'Data Analyst.', 'Problem Solver.'];
+const phrases = ['Web Developer.', 'Data Analyst.', 'Researcher.', 'Problem Solver.'];
 let pIdx = 0, cIdx = 0, deleting = false;
 const typedEl = document.getElementById('typedText');
 
@@ -357,7 +357,9 @@ setInterval(updateTimeAndDate, 1000);
 //   CONTACT FORM — EMAILJS API SERVICE
 // ============================================
 (function () {
-  emailjs.init('ptjm6lBUOgZ0F60Hy');
+  if (typeof emailjs !== 'undefined') {
+    emailjs.init('ptjm6lBUOgZ0F60Hy');
+  }
 })();
 
 async function sendMsg() {
@@ -372,6 +374,11 @@ async function sendMsg() {
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     showStatus('⚠️ Please enter a valid email address.', '#e0a030');
+    return;
+  }
+
+  if (typeof emailjs === 'undefined') {
+    showStatus('❌ The email service is unavailable.', '#e05555', true);
     return;
   }
 
@@ -413,7 +420,7 @@ async function sendMsg() {
 
   } catch (err) {
     console.error('EmailJS error details:', err);
-    showStatus('❌ Something went wrong. Please email: insasaleem6@gmail.com', '#e05555');
+    showStatus('❌ The message could not be sent.', '#e05555', true);
     if (btn) {
       btn.textContent = 'Send Message';
       btn.disabled = false;
@@ -421,10 +428,18 @@ async function sendMsg() {
   }
 }
 
-function showStatus(text, color) {
+function showStatus(text, color, showEmailLink = false) {
   const status = document.getElementById('formStatus');
   if (!status) return;
   status.textContent = text;
+  if (showEmailLink) {
+    const emailLink = document.createElement('a');
+    emailLink.href = 'mailto:insasaleem6@gmail.com';
+    emailLink.textContent = 'Email directly';
+    emailLink.style.color = color;
+    emailLink.style.textDecoration = 'underline';
+    status.append(' ', emailLink);
+  }
   status.style.color = color;
   status.style.display = 'block';
   setTimeout(() => { status.style.display = 'none'; }, 6000);

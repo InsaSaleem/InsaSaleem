@@ -188,10 +188,10 @@ html:has(#loader:not(.hide)) { background: var(--loader-bg); }
 .hamburger.open span:nth-child(2) { opacity:0; }
 .hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
 
-.nav-menu-wrapper { display:block; margin-right:24px; margin-left:auto; }
-.nav-links { display:flex; list-style:none; gap:26px; align-items:center; }
+.nav-menu-wrapper { display:block; margin-right:12px; margin-left:auto; }
+.nav-links { display:flex; list-style:none; gap:clamp(10px, 1.1vw, 15px); align-items:center; }
 .nav-links a {
-  text-decoration:none; font-size:13px; font-weight:500;
+  text-decoration:none; font-size:12px; font-weight:600;
   letter-spacing:.3px; color:var(--fg2); transition:color .2s ease;
   position:relative; padding:4px 0;
 }
@@ -462,6 +462,20 @@ html:has(#loader:not(.hide)) { background: var(--loader-bg); }
 [data-theme="light"] .robotics-logo { background:#fff3e6; color:#a84e1b; }
 
 /* ============================================
+   INTERNSHIPS & EXPERIENCE
+============================================ */
+.internship-list { display:flex; flex-direction:column; }
+.internship-row {
+  display:flex; align-items:center; justify-content:space-between; gap:20px;
+  padding:16px 0; border-bottom:1px solid var(--border);
+}
+.internship-row:first-child { border-top:1px solid var(--border); }
+.internship-row h3 { font-size:15px; font-weight:700; color:var(--fg); }
+.internship-meta { font-size:11px; color:var(--accent-color); font-weight:600; }
+.internship-description { margin-top:3px; font-size:13px; color:var(--fg2); }
+.internship-date { flex-shrink:0; font-size:12px; color:var(--fg3); }
+
+/* ============================================
    CONTACT SECTION
 ============================================ */
 .contact-inner { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
@@ -506,7 +520,7 @@ html:has(#loader:not(.hide)) { background: var(--loader-bg); }
   .contact-inner { grid-template-columns: 1fr; gap: 32px; }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1080px) {
   .nav-logo { order: 1; }
   .theme-toggle { order: 2; margin-left: auto; margin-right: 14px; }
   .hamburger { display: flex; order: 3; }
@@ -540,4 +554,34 @@ html:has(#loader:not(.hide)) { background: var(--loader-bg); }
   .timeline-item { padding-left: 44px; }
   .timeline-container::before { left: 15px; }
   .timeline-marker { width: 32px; height: 32px; font-size: 13px; top: 6px; }
+}
+
+/* ============================================
+   PROJECT SECTION HEADINGS
+============================================ */
+.projects-title { font-size:clamp(34px,6vw,64px); color:var(--fg); }
+.project-subtitle { font-size:13px; font-weight:600; color:var(--fg); margin-bottom:8px; }
+
+/* ============================================
+   CUSTOM CURSOR (ring + dot)
+============================================ */
+.cursor-ring, .cursor-dot {
+  position:fixed; top:0; left:0; pointer-events:none; z-index:10000;
+  border-radius:50%; mix-blend-mode:difference; opacity:0;
+}
+.cursor-ring {
+  width:28px; height:28px; margin:-14px 0 0 -14px; border:2px solid rgba(255,255,255,.35);
+  transition:width .3s ease, height .3s ease, margin .3s ease, background-color .3s ease, border-color .3s ease, opacity .2s ease;
+}
+.cursor-dot { width:8px; height:8px; margin:-4px 0 0 -4px; background:#fff; transition:opacity .2s ease; }
+.cursor-ring.visible, .cursor-dot.visible { opacity:1; }
+.cursor-ring.hovering { width:38px; height:38px; margin:-19px 0 0 -19px; border-color:rgba(255,255,255,.8); background-color:rgba(255,255,255,.08); }
+.cursor-ring.pressed { width:22px; height:22px; margin:-11px 0 0 -11px; }
+html.has-custom-cursor, html.has-custom-cursor * { cursor:none !important; }
+html.has-custom-cursor input, html.has-custom-cursor textarea { cursor:text !important; }
+
+@media (max-width: 700px) {
+  .cert-grid { grid-template-columns:1fr; }
+  .cert-sub { text-align:left; }
+  .internship-row { align-items:flex-start; flex-direction:column; gap:4px; }
 }
